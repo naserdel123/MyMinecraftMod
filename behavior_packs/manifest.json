@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "My Custom World",
+    "description": "عالم جديد بالكامل",
+    "uuid": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+    "version": [1,0,0],
+    "min_engine_version": [1,20,0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb",
+      "version": [1,0,0]
+    }
+  ]
+}
